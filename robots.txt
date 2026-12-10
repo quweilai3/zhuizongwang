@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://quweilai3.github.io/zhuizongwang/sitemap.xml
